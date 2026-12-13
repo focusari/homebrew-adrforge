@@ -8,6 +8,7 @@ cask "adrforge" do
   homepage "https://github.com/focusari/homebrew-adrforge"
 
   depends_on arch: :arm64
+  depends_on macos: ">= :monterey"
 
   app "adrforge.app"
 end

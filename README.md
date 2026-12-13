@@ -15,6 +15,12 @@ Or in one step:
 brew install --cask focusari/adrforge/adrforge
 ```
 
+Recent Homebrew versions may refuse to load casks from a third-party tap until you trust it. If you see an "untrusted tap" error, run:
+
+```sh
+brew trust focusari/adrforge
+```
+
 ## Manual install
 
 Download `adrforge-<version>-macos-arm64.dmg` from the [releases page](../../releases), open it, and drag the app to Applications.
