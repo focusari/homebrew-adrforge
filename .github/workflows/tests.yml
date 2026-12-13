@@ -1,0 +1,14 @@
+name: brew audit
+on:
+  push:
+  pull_request:
+jobs:
+  audit:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tap and audit
+        run: |
+          brew tap-new --no-git local/test
+          cp Casks/*.rb "$(brew --repository local/test)/Casks/"
+          brew audit --cask --online local/test/adrforge
